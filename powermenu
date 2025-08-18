@@ -8,7 +8,7 @@ if [[ $selected = "Shutdown" ]]; then
 elif [[ $selected = "Restart" ]]; then
     reboot
 elif [[ $selected = "Sleep" ]]; then
-    systemctl suspend ; slock
+    systemctl suspend; slock
 elif [[ $selected = "Lock" ]]; then
     slock
 elif [[ $selected = "Cancel" ]]; then
